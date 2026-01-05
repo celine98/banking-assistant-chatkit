@@ -1,0 +1,34 @@
+{
+  "thr_e2cc3473": {
+    "conversation_id": "thread_thr_e2cc3473",
+    "timestamp": "2025-12-31T08:39:25.486764"
+  },
+  "thr_f34c3b67": {
+    "conversation_id": "conv_6954e4fe834881968907cca78aa11b0f099e010e49b2d9b4",
+    "timestamp": "2025-12-31T08:55:38.068344"
+  },
+  "thr_5fcff65c": {
+    "conversation_id": "conv_69577e6f02dc81968d2462cc46b3e08e0346f7324b709010",
+    "timestamp": "2026-01-02T08:14:54.453737"
+  },
+  "thr_108f45fc": {
+    "conversation_id": "conv_695782d22d688195a577132c82c4685806082cfca865275b",
+    "timestamp": "2026-01-02T08:33:33.563675"
+  },
+  "thr_6c3efbd2": {
+    "conversation_id": "conv_6957831f9b28819486600bec8646e4a309e3bcfc7c0c3c18",
+    "timestamp": "2026-01-02T08:34:48.099449"
+  },
+  "thr_04bc34db": {
+    "conversation_id": "conv_6957849f01d8819595b25327130c39d5035491e3a1ab25b8",
+    "timestamp": "2026-01-02T08:41:10.485051"
+  },
+  "thr_7268f3a8": {
+    "conversation_id": "conv_6957aaf256ac8196ae5a87c5eac00e82021510b64364a223",
+    "timestamp": "2026-01-02T11:24:44.730584"
+  },
+  "thr_ea77660c": {
+    "conversation_id": "conv_695c091f5668819694893bb1f89bfc870f6a330c9af3ff99",
+    "timestamp": "2026-01-05T18:55:39.421597"
+  }
+}
